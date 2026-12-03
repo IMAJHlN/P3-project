@@ -9,16 +9,17 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace GarageLog
+using System.Windows;
+using GarageLog.WPF.ViewModels;
+
+namespace GarageLog.WPF
 {
-	/// <summary>
-	/// Interaction logic for MainWindow.xaml
-	/// </summary>
 	public partial class MainWindow : Window
 	{
-		public MainWindow()
+		public MainWindow(MainViewModel viewModel)
 		{
 			InitializeComponent();
+			DataContext = viewModel;
 		}
 	}
 }
