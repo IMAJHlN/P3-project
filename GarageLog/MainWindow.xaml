@@ -10,8 +10,6 @@
 			<ColumnDefinition Width="220"/>
 			<ColumnDefinition Width="*"/>
 		</Grid.ColumnDefinitions>
-
-		<!-- Menu Boczne -->
 		<Border Grid.Column="0" Background="#252526" BorderBrush="#333337" BorderThickness="0,0,1,0">
 			<StackPanel Margin="10,20,10,10">
 				<TextBlock Text="GarageLog" FontSize="26" FontWeight="Bold" Foreground="#007ACC" HorizontalAlignment="Center" Margin="0,0,0,40"/>
@@ -22,7 +20,6 @@
 			</StackPanel>
 		</Border>
 
-		<!-- Główny Obszar Roboczy -->
 		<Grid Grid.Column="1" Margin="20">
 			<TextBlock Text="{Binding CurrentViewText}" 
                        FontSize="18" Foreground="#888888" 
